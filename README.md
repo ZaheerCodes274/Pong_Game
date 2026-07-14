@@ -57,6 +57,10 @@ While building this project, I learned about:
 - Organizing code with functions
 - Keeping score using variables
 
+## 📸 Screenshot
+
+<img width="1000" height="788" alt="Screenshot 2026-07-14 232524" src="https://github.com/user-attachments/assets/618661b8-c657-4b0b-8e1c-89bf0e2f17f0" />
+
 
 ## 🚀 Future Improvements
 
